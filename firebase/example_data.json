@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "uid": "demo_user",
+      "name": "Demo Bride",
+      "email": "demo@example.com",
+      "wedding_date": "2026-06-15"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "vendor1",
+      "name": "Photographe Paris",
+      "category": "Photographe",
+      "location": "Paris",
+      "price_from": 1200,
+      "photo": ""
+    },
+    {
+      "id": "vendor2",
+      "name": "Traiteur Gourmet",
+      "category": "Traiteur",
+      "location": "Paris",
+      "price_from": 3000,
+      "photo": ""
+    }
+  ]
+}

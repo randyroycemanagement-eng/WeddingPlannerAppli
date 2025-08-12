@@ -1,3 +1,4 @@
+
 # 💍 WEDDINGPLANNER
 
 WEDDINGPLANNER est une application mobile francophone dédiée à la mise en relation des futur(e)s marié(e)s avec un réseau de prestataires qualifiés.
@@ -17,7 +18,7 @@ Organiser un mariage est souvent un défi : il faut trouver les bons prestataire
 - **Accueil avec barre de recherche**
 - **Liste de prestataires**
 - **Onglets thématiques**
-- **Connexion et inscription Firebase**
+- **Connexion et inscription Firebase (Email + Google optionnel)**
 - **Gestion et suivi du budget**
 - **Citations inspirantes**
 - **Interface moderne et intuitive**
@@ -28,18 +29,24 @@ Organiser un mariage est souvent un défi : il faut trouver les bons prestataire
 - Firebase Storage
 - GitHub Actions (build APK/AAB)
 
-## 🚀 Installation
+## 🚀 Installation rapide
 1. Cloner le projet
-2. Installer les dépendances `flutter pub get`
-3. Configurer Firebase (`google-services.json`)
-4. Lancer l’application : `flutter run`
+   ```bash
+   git clone <YOUR_REPO_URL>
+   cd WEDDINGPLANNER_ready_to_code
+   ```
+2. Installer les dépendances
+   ```bash
+   flutter pub get
+   ```
+3. Configurer Firebase
+   - Crée un projet Firebase
+   - Télécharge `google-services.json` (Android) et `GoogleService-Info.plist` (iOS)
+   - Place `google-services.json` dans `android/app/`
+   - Place `GoogleService-Info.plist` dans `ios/Runner/`
+4. Lancer l’application
+   ```bash
+   flutter run
+   ```
 
-## 🔧 CI/CD
-Le projet inclut un workflow GitHub Actions pour builder un APK debug ou release.
-Voir README_CI.md pour plus d'infos.
-
-## 🤝 Contribution
-Les contributions sont les bienvenues !
-
-## 📄 Licence
-MIT
+Voir `README_CI.md` pour la configuration CI (GitHub Actions) et la génération automatique d'APK.

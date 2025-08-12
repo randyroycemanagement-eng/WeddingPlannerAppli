@@ -1,13 +1,18 @@
-# 📦 CI/CD avec GitHub Actions
 
-Ce projet inclut un workflow GitHub Actions pour construire un APK Android automatiquement.
+# CI/CD - GitHub Actions (WEDDINGPLANNER)
 
-## Étapes
-1. Pousser ce projet sur un repo GitHub
-2. Aller dans l’onglet **Actions** et activer GitHub Actions
-3. Lancer le workflow `Android CI - Build APK`
-4. Télécharger l'APK depuis les **Artifacts**
+Ce dépôt inclut un workflow GitHub Actions pour builder automatiquement un APK Android (debug ou release).
 
-Pour un APK Release signé :
-- Ajouter les secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS`
-- Fournir également `google-services.json`
+## Utilisation rapide
+1. Pousser ce dépôt sur GitHub (branche main).
+2. Dans l'onglet Actions, lancer le workflow **Android CI - Build APK** (Run workflow).
+3. Sélectionner `build_type`: `debug` ou `release`.
+
+## Secrets recommandés pour release
+- ANDROID_KEYSTORE_BASE64 : contenu base64 du keystore (.jks)
+- ANDROID_KEYSTORE_PASSWORD
+- ANDROID_KEY_PASSWORD
+- ANDROID_KEY_ALIAS
+
+## Optionnel: google-services.json via secret
+Pour garder `google-services.json` hors du repo, encode-le en base64 et ajoute-le en secret `FIREBASE_CONFIG_ANDROID_BASE64`. Le workflow peut être modifié pour écrire ce fichier avant la build.
